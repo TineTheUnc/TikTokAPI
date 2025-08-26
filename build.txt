@@ -1,0 +1,4 @@
+displayName = TokTok API
+author = Tine
+version = 0.2
+dllReferences = protobuf-net, protobuf-net.Core, TikTokLiveSharp, Microsoft.CodeAnalysis.CSharp.Scripting, Microsoft.CodeAnalysis.Scripting

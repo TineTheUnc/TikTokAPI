@@ -1,0 +1,9 @@
+This mod is library for connect to TikTok live.
+
+Method
+- async Task StartClient(string username, CancellationToken? cancellationToken = null, Action<Exception> onConnectException = null, bool retryConnection = false)
+- async Task StopClient()
+- string ResiterEventHandler<T>(string eventName, TikTokEventHandler<T> handler)
+
+Required:
+- tiktokUsername

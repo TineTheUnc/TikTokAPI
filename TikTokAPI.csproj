@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<!-- Import tModLoader mod properties -->
+	<Import Project="..\tModLoader.targets" />
+
+	<!-- General -->
+	<PropertyGroup>
+		
+	</PropertyGroup>
+	<ItemGroup>
+	  <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Scripting" Version="4.12.0" />
+	  <PackageReference Include="Microsoft.CodeAnalysis.Scripting.Common" Version="4.12.0" />
+	  <PackageReference Include="TikTokLive_Sharp" Version="1.2.2" />
+	</ItemGroup>
+
+	<!-- References -->
+
+</Project>

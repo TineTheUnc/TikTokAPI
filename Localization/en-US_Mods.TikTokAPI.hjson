@@ -1,0 +1,17 @@
+"Keybinds.Toggle Systems.DisplayName": Toggle  Systems
+
+Configs: {
+	RunnerConfig: {
+		DisplayName: Runner Config
+
+		UserId: {
+			Label: User Id
+			Tooltip: ""
+		}
+
+		EnableCodeRunner: {
+			Label: Enable Code Runner
+			Tooltip: ""
+		}
+	}
+}
